@@ -177,6 +177,10 @@ KitCheck is an independent project. It is not made by or affiliated with Element
 
 Bug reports, false positives and new rule ideas are all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Credits
+
+KitCheck is built by Shahporan Razu with [Raddito Agency](https://raddito.agency) as a contributor.
+
 ## License
 
 [MIT](LICENSE)

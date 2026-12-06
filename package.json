@@ -15,6 +15,12 @@
   ],
   "license": "MIT",
   "author": "Shahporan Razu",
+  "contributors": [
+    {
+      "name": "Raddito Agency",
+      "url": "https://raddito.agency"
+    }
+  ],
   "homepage": "https://github.com/radditoagency/kitcheck#readme",
   "repository": {
     "type": "git",
