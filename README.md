@@ -129,7 +129,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: radditoagency/kitcheck@v0
+      - uses: radditoagency/kitcheck@v0.1.0
         with:
           path: templates
           pro: true
