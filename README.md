@@ -1,5 +1,7 @@
 # KitCheck
 
+[![npm](https://img.shields.io/npm/v/kitcheck)](https://www.npmjs.com/package/kitcheck) [![CI](https://github.com/radditoagency/kitcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/radditoagency/kitcheck/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Check Elementor templates, copied sections and template kits for problems **before** you import them or ship them to buyers.
 
 ```text
