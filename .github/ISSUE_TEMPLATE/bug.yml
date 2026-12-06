@@ -1,0 +1,28 @@
+name: Bug or missed problem
+description: KitCheck crashed, gave a wrong result, or missed something that broke an import.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include the command you ran and the output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: json
+    attributes:
+      label: JSON that shows it (optional)
+      description: Remove private URLs and client names first.
+      render: json
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: kitcheck 0.1.0, Node 22, Elementor 3.24.2

@@ -1,0 +1,14 @@
+{
+  "manifest_version": "1.0.1",
+  "title": "Northwind Agency Kit",
+  "page_builder": "elementor",
+  "kit_version": "1.0.0",
+  "required_plugins": [
+    { "name": "Elementor", "version": "3.24.0", "file": "elementor/elementor.php", "author": "Elementor.com" }
+  ],
+  "templates": [
+    { "name": "Home", "screenshot": "screenshots/home.jpg", "source": "templates/home.json", "type": "single-page" },
+    { "name": "Header", "screenshot": "screenshots/header.jpg", "source": "templates/header.json", "type": "section" },
+    { "name": "Contact", "screenshot": "screenshots/contact.jpg", "source": "templates/contact.json", "type": "single-page" }
+  ]
+}

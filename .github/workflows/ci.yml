@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Node ${{ matrix.node }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+
+  action:
+    name: GitHub Action smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Clean example passes
+        uses: ./
+        with:
+          path: examples/clean-hero.json
+          strict: true
+      - name: Example with problems fails
+        id: problems
+        continue-on-error: true
+        uses: ./
+        with:
+          path: examples/problems.json examples/kit-with-problems
+      - name: Check that it failed
+        if: steps.problems.outcome != 'failure'
+        run: |
+          echo "kitcheck should have failed on the problem examples"
+          exit 1

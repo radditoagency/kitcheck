@@ -1,0 +1,35 @@
+{
+  "version": "0.4",
+  "title": "Hero Section",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "7a1c3e9",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "flex_direction": "column",
+        "content_width": "boxed"
+      },
+      "elements": [
+        {
+          "id": "2b8d0f4",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": { "title": "Websites that pay for themselves", "header_size": "h1" },
+          "elements": []
+        },
+        {
+          "id": "9e4a6c2",
+          "elType": "widget",
+          "widgetType": "button",
+          "isInner": false,
+          "settings": { "text": "Book a call", "link": { "url": "https://example.com/contact", "is_external": "", "nofollow": "" } },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

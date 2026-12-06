@@ -1,0 +1,20 @@
+name: Rule idea
+description: Suggest a new check.
+labels: [rule idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem it would catch
+      description: What goes wrong after import when this is not caught?
+    validations:
+      required: true
+  - type: textarea
+    id: detect
+    attributes:
+      label: How to spot it in the JSON
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Suggested default severity
+      options: [error, warning, info]

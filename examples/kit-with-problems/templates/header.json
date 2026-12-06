@@ -1,0 +1,29 @@
+{
+  "version": "0.4",
+  "title": "Header",
+  "type": "header",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "4c5d6e7",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "flex_direction": "column",
+        "content_width": "boxed"
+      },
+      "elements": [
+        {
+          "id": "1a2b3c4",
+          "elType": "widget",
+          "widgetType": "nav-menu",
+          "isInner": false,
+          "settings": {
+            "menu": "main"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

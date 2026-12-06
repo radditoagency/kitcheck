@@ -1,0 +1,53 @@
+{
+  "name": "kitcheck",
+  "version": "0.1.0",
+  "description": "Check Elementor templates, copied elements and template kits for problems before you import them.",
+  "keywords": [
+    "elementor",
+    "elementor-template",
+    "template-kit",
+    "wordpress",
+    "lint",
+    "linter",
+    "validator",
+    "cli",
+    "github-action"
+  ],
+  "license": "MIT",
+  "author": "Shahporan Razu",
+  "homepage": "https://github.com/radditoagency/kitcheck#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/radditoagency/kitcheck.git"
+  },
+  "bugs": {
+    "url": "https://github.com/radditoagency/kitcheck/issues"
+  },
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "kitcheck": "bin/kitcheck.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint:examples": "node bin/kitcheck.js examples/"
+  }
+}

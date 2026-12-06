@@ -1,0 +1,63 @@
+{
+  "version": "0.4",
+  "title": "",
+  "type": "page",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "a1b2c3d",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "c0ffee1",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "c0ffee1",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": { "image": { "id": 412, "url": "http://demo.mytheme.com/wp-content/uploads/2026/05/team.jpg" } },
+              "elements": []
+            },
+            {
+              "id": "5d6e7f8",
+              "elType": "widget",
+              "widgetType": "form",
+              "settings": { "form_name": "Contact" },
+              "elements": []
+            },
+            {
+              "id": "6e7f8a9",
+              "elType": "widget",
+              "widgetType": "eael-fancy-text",
+              "settings": {},
+              "elements": []
+            },
+            {
+              "id": "7f8a9b0",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": { "html": "<a href=\"https://staging.mytheme.com/pricing\" onclick=\"track()\">Pricing</a>" },
+              "elements": []
+            },
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": { "title": "About us", "__dynamic__": { "title": "[elementor-tag id=\"\" name=\"post-title\" settings=\"%7B%7D\"]" } },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "8a9b0c1",
+          "elType": "widget",
+          "widgetType": "spacer",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

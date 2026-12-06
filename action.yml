@@ -1,0 +1,49 @@
+name: KitCheck
+description: Check Elementor templates, copied sections and template kits for problems before they ship.
+author: Shahporan Razu
+branding:
+  icon: check-square
+  color: purple
+
+inputs:
+  path:
+    description: Files, folders or ZIP files to check, separated by spaces.
+    required: false
+    default: '.'
+  pro:
+    description: Set to true when the site has Elementor Pro.
+    required: false
+    default: 'false'
+  target:
+    description: Oldest Elementor version the templates must work with, such as 3.24.
+    required: false
+    default: ''
+  strict:
+    description: Set to true to fail on warnings as well as errors.
+    required: false
+    default: 'false'
+  args:
+    description: Any other KitCheck options, such as "--allow-host cdn.example.com".
+    required: false
+    default: ''
+
+runs:
+  using: composite
+  steps:
+    - name: Run KitCheck
+      shell: bash
+      env:
+        KITCHECK_PATH: ${{ inputs.path }}
+        KITCHECK_PRO: ${{ inputs.pro }}
+        KITCHECK_TARGET: ${{ inputs.target }}
+        KITCHECK_STRICT: ${{ inputs.strict }}
+        KITCHECK_ARGS: ${{ inputs.args }}
+      run: |
+        set -euo pipefail
+        flags=(--format github)
+        [[ "$KITCHECK_PRO" == "true" ]] && flags+=(--pro)
+        [[ "$KITCHECK_STRICT" == "true" ]] && flags+=(--strict)
+        [[ -n "$KITCHECK_TARGET" ]] && flags+=(--target "$KITCHECK_TARGET")
+        read -ra extra <<< "$KITCHECK_ARGS"
+        read -ra paths <<< "$KITCHECK_PATH"
+        node "$GITHUB_ACTION_PATH/bin/kitcheck.js" "${flags[@]}" "${extra[@]}" -- "${paths[@]}"

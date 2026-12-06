@@ -1,0 +1,29 @@
+name: False positive
+description: KitCheck reported a problem that is not a problem.
+labels: [false positive]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Rule id
+      placeholder: deps/addon
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this is fine
+      description: For example, "nested-carousel is part of Elementor Pro".
+    validations:
+      required: true
+  - type: textarea
+    id: json
+    attributes:
+      label: Smallest JSON that shows it
+      description: Remove private URLs and client names first.
+      render: json
+  - type: input
+    id: versions
+    attributes:
+      label: KitCheck, Elementor and Elementor Pro versions
+      placeholder: kitcheck 0.1.0, Elementor 3.24.2, Pro 3.24.1
