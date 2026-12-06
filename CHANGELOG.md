@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
 - Added npm, CI and license badges to the README.
 - Credited Raddito Agency as a contributor in the README and package.json.
